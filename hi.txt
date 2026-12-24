@@ -1,2 +1,1 @@
-"Demo" 
-"HI. Im Rishid"
+Hi. im Rishid
